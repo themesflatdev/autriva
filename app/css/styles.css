@@ -6473,12 +6473,6 @@ label input:checked ~ .btn-checkbox:after {
   padding: 24px 31px 13px 33px;
 }
 
-.listing-list-section .box-car-list.style-2 .content .days-box {
-  padding-top: 24px !important;
-  margin-top: 24px !important;
-  border-top: 1px solid #ededed !important;
-}
-
 .listing-wrap-map .list-car-1.list-car-list-1 .box-car-list:not(:last-child) {
   margin-bottom: 30px;
 }
@@ -8657,8 +8651,22 @@ label input:checked ~ .btn-checkbox:after {
   z-index: 12;
 }
 
+.box-tab {
+  overflow-x: auto;
+}
+
+.magin-auto {
+  margin: 0 auto;
+}
+
+.flat-tabs {
+  margin-bottom: 48px;
+  gap: 10px;
+}
 .flat-tabs .tab-title li {
+  max-width: 100%;
   position: relative;
+  width: max-content;
   cursor: pointer;
   min-width: 162px;
   padding: 15px;
@@ -9952,11 +9960,14 @@ label input:checked ~ .btn-checkbox:after {
     margin-bottom: 0px;
   }
   .slider.style1 .content {
-    max-width: 70%;
+    max-width: 100%;
   }
   .slider .slider-item .content .category-list-car li {
     padding: 5px 15px;
     font-size: 12px;
+  }
+  .slider.style1 .slider-item .content .category-list-car li {
+    padding: 0px 0px;
   }
   .slider.style10 .slider-bottom {
     margin: 0px 83px 0px 15px;
@@ -10019,7 +10030,7 @@ label input:checked ~ .btn-checkbox:after {
     padding: 120px 0 700px;
   }
   .slider.style1 .content {
-    padding: 200px 15px 640px 15px;
+    padding: 200px 15px 600px 15px !important;
   }
   .slider.style2 .content {
     padding: 145px 0px 645px 0px;
@@ -14268,6 +14279,9 @@ label input:checked ~ .btn-checkbox:after {
 }
 .box-car-list .content {
   padding: 19px 14px 22px 16px;
+  flex-direction: column !important;
+  display: flex;
+  justify-content: space-between;
 }
 .box-car-list .content .link-style-1 {
   margin-bottom: 12px;
@@ -16568,7 +16582,7 @@ label input:checked ~ .btn-checkbox:after {
     margin-right: 0px;
   }
   .blog-article-left {
-    min-width: 50%;
+    max-width: 50%;
   }
   .why-choose-us-5 .content-wcs {
     padding-left: 40px;
@@ -16580,6 +16594,9 @@ label input:checked ~ .btn-checkbox:after {
   }
 }
 @media (max-width: 1320px) {
+  .partner-item.style-2 {
+    padding: 22px 15px 21px 15px;
+  }
   .sale-agents-detail.gap-48 {
     gap: 30px;
   }
@@ -16800,6 +16817,15 @@ label input:checked ~ .btn-checkbox:after {
   }
 }
 @media (max-width: 1080px) {
+  .slider.style1 .content {
+    padding: 180px 36px 300px 36px;
+  }
+  .section-why-choose-us .content-wcs {
+    padding-top: 0px;
+  }
+  .section-why-choose-us .content-wcs .heading-section p {
+    margin-top: 20px;
+  }
   .listing-gallery.style-6 {
     grid-template-columns: 1fr 160px;
   }
@@ -16866,9 +16892,6 @@ label input:checked ~ .btn-checkbox:after {
   }
   .main-header.style5 {
     padding: 0px 0px;
-  }
-  .blog-article-left {
-    flex-shrink: 2;
   }
   .slider.home2 video {
     height: 850px;
@@ -17145,9 +17168,10 @@ label input:checked ~ .btn-checkbox:after {
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
   }
-  .flat-tabs .tab-title.style {
-    overflow-x: scroll;
+  .flat-tabs .tab-title {
     white-space: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
   .blog-article-item.style2 .images {
     max-width: 100%;
@@ -17318,6 +17342,23 @@ label input:checked ~ .btn-checkbox:after {
   }
 }
 @media (max-width: 767px) {
+  .specifications-wrap.style3 .specifications {
+    min-width: 90px !important;
+    min-height: 90px !important;
+    padding: 13px 10px;
+    width: 100%;
+  }
+  .specifications-wrap.style3 .specifications .specifications-icon {
+    font-size: 20px;
+    margin-bottom: 3px;
+  }
+  .specifications-wrap .specifications .specifications-content p {
+    margin-bottom: 0px;
+    font-size: 10px;
+  }
+  .specifications-wrap .specifications .specifications-content .fs-18 {
+    font-size: 14px;
+  }
   .tf-testimonial.style-7 {
     flex-direction: column;
   }
@@ -17791,7 +17832,7 @@ label input:checked ~ .btn-checkbox:after {
   }
   .blog-article-item.style3 .content {
     padding-bottom: 0px;
-    padding-top: 0px;
+    padding-top: 20px;
   }
   .partner-item.style-2 {
     padding: 22px 20px 21px 20px;
@@ -17949,10 +17990,6 @@ label input:checked ~ .btn-checkbox:after {
   .box-car-list .content .days-box {
     padding-top: 10px;
     margin-top: 10px;
-  }
-  .box-car-list .image-group .top .flag-tag {
-    padding: 4px 6px;
-    font-size: 10px;
   }
   .box-car-list .content {
     padding: 15px 10px 15px 10px;
@@ -18143,6 +18180,9 @@ label input:checked ~ .btn-checkbox:after {
   }
 }
 @media (max-width: 480px) {
+  .slider.style11 .slider-item {
+    height: 600px;
+  }
   .image-about-us .counter-wrap {
     position: relative;
     top: 0%;
